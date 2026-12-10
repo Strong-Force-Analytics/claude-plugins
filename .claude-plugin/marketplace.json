@@ -37,7 +37,7 @@
         "source": "url",
         "url": "https://github.com/Strong-Force-Analytics/sfa-team.git"
       },
-      "description": "Team kit: answers how SFA works from the team handbook, Trello through the official Trello MCP server plus a small helper, the card gates /sfa:card-new, /sfa:card-start, /sfa:card-submit and /sfa:card-close, the team commands /sfa:setup, /sfa:ask, /sfa:onboard and /sfa:daily-update, and the role report /sfa:ceo."
+      "description": "Team kit: answers how SFA works from the team handbook, one section at a time; Trello through the kit's own sfa-trello server; GitHub and read-only meeting notes; the card gates /sfa:card-new, /sfa:card-start, /sfa:card-submit and /sfa:card-close; and the team commands /sfa:setup, /sfa:ask, /sfa:onboard, /sfa:daily-update, /sfa:wiki-update and /sfa:ceo."
     }
   ],
   "renames": {
