@@ -16,6 +16,14 @@
       "description": "Opus architect delegates bounded work to Haiku/Sonnet subagents (scout, runner, builder)."
     },
     {
+      "name": "ninja-nexus",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Strong-Force-Analytics/ninja-nexus.git"
+      },
+      "description": "NinjaTrader 8 tools for agents (status, bars, backtests, charts, Playback). Internal: needs SSH access to the team's trading server."
+    },
+    {
       "name": "okf",
       "source": {
         "source": "url",
