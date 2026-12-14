@@ -1,8 +1,9 @@
 # claude-plugins
 
 Strong Force Analytics' **Claude Code plugin marketplace**. One place to get the Claude
-Code add-ons our team shares, installed with two commands. Public — no access request
-needed to install.
+Code add-ons our team shares, installed with two commands. The list is public, and most
+plugins install with no access request. A plugin in a private repo needs membership of the
+GitHub organization; see "Install a plugin" below.
 
 ## Plugins
 
