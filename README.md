@@ -1,8 +1,9 @@
 # claude-plugins
 
 Strong Force Analytics' **Claude Code plugin marketplace**. One place to get the Claude
-Code add-ons our team shares, installed with two commands. Public — no access request
-needed to install.
+Code add-ons our team shares, installed with two commands. The list is public, and most
+plugins install with no access request. A plugin in a private repo needs membership of the
+GitHub organization; see "Install a plugin" below.
 
 ## Plugins
 
@@ -16,14 +17,24 @@ needed to install.
 
 ## Install a plugin
 
-Requirements: [Claude Code](https://code.claude.com) and `git`. Both this repo and the
-plugin repos it lists are public, so no GitHub access or login is required.
+Requirements: [Claude Code](https://code.claude.com) and `git`. This repo is public, and
+most plugins it lists are in public repos, so they need no GitHub access or login. Two are in
+private repos: `ninja-nexus` and `sfa`. Only members of the Strong-Force-Analytics GitHub
+organization can install them, and only after `gh auth login` and `gh auth setup-git`, so
+git can reach the private repo (see [CONTRIBUTING](CONTRIBUTING.md)). Anyone else gets a
+clone error for those two.
 
 ```
 /plugin marketplace add Strong-Force-Analytics/claude-plugins
 /plugin install architect-crew@sfa-plugins
 /reload-plugins
 ```
+
+If `/plugin marketplace list` already shows `sfa-plugins` (the `sfa` plugin's
+`/sfa:setup` adds it), skip the `add` line. Claude Code refuses it with
+`its source doesn't match its extraKnownMarketplaces entry`, because setup saved the
+marketplace under its full git URL. Run `/plugin marketplace update sfa-plugins` instead,
+then the `install` line.
 
 The marketplace is named `sfa-plugins`; that's the part after `@`. You only add the
 marketplace once, then install any plugin from it.
