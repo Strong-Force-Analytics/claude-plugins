@@ -13,7 +13,7 @@
         "source": "url",
         "url": "https://github.com/Strong-Force-Analytics/architect-crew.git"
       },
-      "description": "Opus architect delegates bounded work to Haiku/Sonnet subagents (scout, runner, builder)."
+      "description": "Opus architect delegates bounded work to Haiku/Sonnet subagents (scout, runner, builder, reviewer)."
     },
     {
       "name": "ninja-nexus",
